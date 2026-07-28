@@ -1,0 +1,25 @@
+{
+  "_comment": "Sample Gemini Vision AI response for a physical toll slip (paper receipt photo). All values are fictitious examples.",
+  "confidence": "high",
+  "document_type": ["toll_slip"],
+  "toll_plaza_metadata": [
+    {
+      "toll_plaza_name": "Kundali Fee Plaza",
+      "toll_plaza_code": null,
+      "vehicle_number": "DL01MA6238",
+      "vehicle_number_confidence": "full",
+      "vehicle_class": "Car/Jeep/Van",
+      "amount": 215.0,
+      "pass_amount": null,
+      "transaction_date": "15/07/2025",
+      "transaction_time": "10:30:45",
+      "toll_type": "one_time",
+      "payment_method": "cash",
+      "valid_for_month": null,
+      "valid_from": null,
+      "valid_to": null,
+      "expressway_name": null,
+      "state": "Haryana"
+    }
+  ]
+}

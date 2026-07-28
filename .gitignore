@@ -1,0 +1,87 @@
+# ─────────────────────────────────────────────────────────────
+# PRIVATE DATA (company confidential — never commit)
+# ─────────────────────────────────────────────────────────────
+
+# Input documents (33,000+ toll receipts, vehicle data)
+internal input data/
+
+# Vision AI batch queue (13,406 files)
+extraction_for_gemini/
+
+# Keep READMEs inside gitignored folders (for documentation)
+!internal input data/README.md
+!extraction_for_gemini/README.md
+
+# ─────────────────────────────────────────────────────────────
+# OUTPUT DATA (large generated files — regenerable from code)
+# ─────────────────────────────────────────────────────────────
+
+# Main pipeline outputs (638K records, 126MB+)
+toll-price-extraction/output/*.csv
+toll-price-extraction/output/*.zip
+toll-price-extraction/output/*.json
+toll-price-extraction/output/*.jsonl
+
+# Keep the output README
+!toll-price-extraction/output/README.md
+
+# ─────────────────────────────────────────────────────────────
+# REFERENCE DATA (toll master, geocoding inputs — company data)
+# ─────────────────────────────────────────────────────────────
+
+toll-price-extraction/data/*.csv
+toll-price-extraction/data/*.zip
+toll-price-extraction/data/extraction_for_gemini_filenames.txt
+
+# ─────────────────────────────────────────────────────────────
+# CACHED API RESPONSES (Vision AI cache — large, regenerable)
+# ─────────────────────────────────────────────────────────────
+
+toll-price-extraction/cache/
+
+# ─────────────────────────────────────────────────────────────
+# PYTHON ARTIFACTS
+# ─────────────────────────────────────────────────────────────
+
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ─────────────────────────────────────────────────────────────
+# ENVIRONMENT & SECRETS
+# ─────────────────────────────────────────────────────────────
+
+.env
+*.env
+.env.*
+
+# ─────────────────────────────────────────────────────────────
+# PROJECT MANAGEMENT (internal specs — not needed in public repo)
+# ─────────────────────────────────────────────────────────────
+
+.kiro/
+planning/
+
+# ─────────────────────────────────────────────────────────────
+# IDE & OS
+# ─────────────────────────────────────────────────────────────
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─────────────────────────────────────────────────────────────
+# JUPYTER
+# ─────────────────────────────────────────────────────────────
+
+.ipynb_checkpoints/
+toll-price-extraction/notebooks/

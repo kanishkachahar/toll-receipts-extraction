@@ -1,0 +1,31 @@
+{
+  "input_dirs": {
+    "fastag": "../internal input data/toll_charges__fastag_e_statements",
+    "physical_slips": "../internal input data/toll_charges__physical_slips",
+    "new_data": "../internal input data/new data",
+    "docs_new_data": "../internal input data/documents for extracttion/new data",
+    "docs_fastag": "../internal input data/documents for extracttion/toll_charges__fastag_e_statements",
+    "docs_physical": "../internal input data/documents for extracttion/toll_charges__physical_slips",
+    "proof_physical": "../internal input data/documents for extracttion/toll_proof_images/physical_slips",
+    "proof_monthly": "../internal input data/documents for extracttion/toll_proof_images/monthly_passes",
+    "proof_fastag": "../internal input data/documents for extracttion/toll_proof_images/fastag_e_statements"
+  },
+  "vehicle_mapping": {
+    "repo_csv_pattern": "../internal input data/internal vehicle no to vehicle type mapping/vehicle_repo_report*.csv",
+    "type_mapping_file": "../internal input data/internal vehicle no to vehicle type mapping/vehicle mapping.md"
+  },
+  "output_dir": "output",
+  "cache_dir": "cache",
+  "vision_ai": {
+    "provider": "google",
+    "model": "gemini-3.1-flash-lite",
+    "api_key_env_var": "GOOGLE_API_KEY",
+    "max_cost_usd": 5.00,
+    "batch_rpm": 10,
+    "batch_workers": 3,
+    "max_retries": 3
+  },
+  "direction_detection": {
+    "window_hours": 24
+  }
+}

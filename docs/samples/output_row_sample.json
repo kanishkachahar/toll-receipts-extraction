@@ -1,0 +1,18 @@
+{
+  "_comment": "Sample row from extracted_toll_data.csv (as JSON for readability). All values are fictitious.",
+  "toll_plaza_name": "Kundali Fee Plaza",
+  "toll_plaza_code": "002003",
+  "toll_plaza_code_source": "direct",
+  "vehicle_number": "DL01MA6238",
+  "vehicle_type": "Truck 17Ft",
+  "normalized_category": "LCV",
+  "actual_vehicle_category": "VC04(Car/Jeep/VAN)",
+  "amount": 215.0,
+  "direction": "single",
+  "date": "2025-07-15T10:30:00",
+  "source": "fastag",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reason": "",
+  "source_file": "TRP_FMS_REIMBURSEMENT_2025-07_1015_1412CACE22000HP_DL01MA6238_Toll Charges_MONTH_FastTag E-Statements-REIM10152025071754909293-1754909293.pdf"
+}

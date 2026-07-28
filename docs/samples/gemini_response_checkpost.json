@@ -1,0 +1,24 @@
+{
+  "_comment": "Sample Gemini Vision AI response for an MCD/SDMC checkpost pass. All values are fictitious examples.",
+  "confidence": "medium",
+  "document_type": ["mcd_pass"],
+  "checkpost_metadata": [
+    {
+      "checkpost_name": "Badarpur Border Checkpost",
+      "toll_plaza_name": "Badarpur Border",
+      "vehicle_number": "DL01LAB3874",
+      "vehicle_number_confidence": "full",
+      "vehicle_class": "LCV",
+      "pass_type": "monthly",
+      "tax_mode": "Environment Compensation Charge",
+      "tax_amount": null,
+      "pass_amount": 1500.0,
+      "valid_for_month": "July 2025",
+      "valid_from": "01/07/2025",
+      "valid_to": "31/07/2025",
+      "payment_date": "28/06/2025",
+      "expressway_name": null,
+      "state": "Delhi"
+    }
+  ]
+}
